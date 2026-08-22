@@ -20,14 +20,6 @@
 
 <div align="center">
   
-  <!-- Базовые карточки (должны работать всегда) -->
-  <img src="https://github-readme-stats.vercel.app/api?username=shlepa-dev&show_icons=true&theme=default" />
-  
-  <br/><br/>
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shlepa-dev&layout=compact&theme=default" />
-  
-  <br/><br/>
   
   <!-- Альтернативная статистика (если первая не работает) -->
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shlepa-dev&theme=default" />
