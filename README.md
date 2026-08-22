@@ -36,11 +36,6 @@
 
 ---
 
-### 🏆 Достижения
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shlepa-dev&theme=flat" />
-</div>
 
 ---
 
