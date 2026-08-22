@@ -52,22 +52,47 @@
 
 ###
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Flowseal&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru">
-</p>
+<br/>
+
+<!-- Строка статистики -->
+<div align="center">
+  <a href="https://github.com/shelepa_dev">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shelepa_dev&show_icons=true&theme=radical&hide_border=true&count_private=true&locale=ru" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shelepa_dev&layout=compact&theme=radical&hide_border=true&langs_count=6" />
+  </a>
+</div>
 
 ###
 
-<p align="center">
-  <img src="https://github-profile-trophy-tawny.vercel.app/?username=Flowseal&theme=radical&no-frame=true&no-bg=true&margin-w=4">
-</p>
+<br/>
+
+<!-- Трофеи -->
+<div align="center">
+  <a href="https://github.com/shelepa_dev">
+    <img src="https://github-profile-trophy.vercel.app/?username=shelepa_dev&theme=radical&no-frame=true&margin-w=15&row=1" />
+  </a>
+</div>
 
 ###
 
+<br/>
+
+<!-- Стрелка (Streak) -->
+<div align="center">
+  <a href="https://github.com/shelepa_dev">
+    <img src="https://streak-stats.demolab.com/?user=shelepa_dev&theme=radical&hide_border=true" />
+  </a>
+</div>
+
+###
+
+<br/>
+
+<!-- Змейка -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Flowseal/Flowseal/refs/heads/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Flowseal/Flowseal/refs/heads/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Flowseal/Flowseal/refs/heads/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shelepa_dev/shelepa_dev/refs/heads/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shelepa_dev/shelepa_dev/refs/heads/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/shelepa_dev/shelepa_dev/refs/heads/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
