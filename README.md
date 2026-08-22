@@ -56,9 +56,9 @@
 
 <!-- Строка статистики -->
 <div align="center">
-  <a href="https://github.com/Shlepa_dev">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Shlepa_dev&show_icons=true&theme=radical&hide_border=true&count_private=true&locale=ru" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shlepa_dev&layout=compact&theme=radical&hide_border=true&langs_count=6" />
+  <a href="https://github.com/shlepa-dev">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shlepa-dev&show_icons=true&theme=radical&hide_border=true&count_private=true&locale=ru" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shlepa-dev&layout=compact&theme=radical&hide_border=true&langs_count=6" />
   </a>
 </div>
 
@@ -68,8 +68,8 @@
 
 <!-- Трофеи -->
 <div align="center">
-  <a href="https://github.com/Shlepa_dev">
-    <img src="https://github-profile-trophy.vercel.app/?username=Shlepa_dev&theme=radical&no-frame=true&margin-w=15&row=1" />
+  <a href="https://github.com/shlepa-dev">
+    <img src="https://github-profile-trophy.vercel.app/?username=shlepa-dev&theme=radical&no-frame=true&margin-w=15&row=1" />
   </a>
 </div>
 
@@ -79,8 +79,8 @@
 
 <!-- Стрелка (Streak) -->
 <div align="center">
-  <a href="https://github.com/Shlepa_dev">
-    <img src="https://streak-stats.demolab.com/?user=Shlepa_dev&theme=radical&hide_border=true" />
+  <a href="https://github.com/shlepa-dev">
+    <img src="https://streak-stats.demolab.com/?user=shlepa-dev&theme=radical&hide_border=true" />
   </a>
 </div>
 
@@ -91,8 +91,8 @@
 <!-- Змейка -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shlepa_dev/Shlepa_dev/refs/heads/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shlepa_dev/Shlepa_dev/refs/heads/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Shlepa_dev/Shlepa_dev/refs/heads/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shlepa-dev/shlepa-dev/refs/heads/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shlepa-dev/shlepa-dev/refs/heads/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/shlepa-dev/shlepa-dev/refs/heads/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
