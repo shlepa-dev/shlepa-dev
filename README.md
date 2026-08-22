@@ -1,4 +1,4 @@
-<h1 align="center">🐉 Shlepa_dev</h1>
+<h1 align="center">🐉 Shlepa-dev</h1>
 <h3 align="center">web developer</h3>
 
 ---
