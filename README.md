@@ -1,63 +1,29 @@
-<h1 align="center"> Shlepa_dev </h1>
-
-<h3 align="center">Веб-разработчик | Python-разработчик</h3>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shlepa-dev/shlepa-dev/main/изображение.png" alt="Shlepa_dev" />
+</div>
 
 ###
 
-<!-- Только то, что ты знаешь -->
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html" height="40" alt="html logo" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwind logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=sass" height="40" alt="sass logo" />
 </div>
 
 ###
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=django" height="40" alt="django logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="flask logo" />
 </div>
 
 ###
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo" />
-</div>
-
----
-
-### 🚀 Мои навыки
-
-<div align="center">
-  <table>
-    <tr>
-      <td><b>Frontend</b></td>
-      <td>HTML, CSS, JavaScript, React, Tailwind, Sass</td>
-    </tr>
-    <tr>
-      <td><b>Backend</b></td>
-      <td>Python, Django, Flask</td>
-    </tr>
-    <tr>
-      <td><b>Инструменты</b></td>
-      <td>Git, GitHub, VS Code</td>
-    </tr>
-  </table>
 </div>
 
 ---
