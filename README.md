@@ -1,4 +1,4 @@
-Shlepa dev
+<h1 align="center">🐉 Shlepa_dev / web developer </h1>
 
 ###
 
@@ -24,31 +24,14 @@ Shlepa dev
   <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo" />
 </div>
 
----
-
-### 📊 Статистика
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shlepa-dev&show_icons=true&theme=radical&hide_border=true" />
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shlepa-dev&layout=compact&theme=radical&hide_border=true" />
-</div>
-
----
-
-### 📫 Контакты
-
-<div align="center">
-  <a href="https://t.me/Shlepa_dev">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="mailto:shlepa.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
-
----
+###
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shlepa-dev&color=blueviolet&style=flat" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shlepa-dev&theme=radical&show_icons=true&hide_border=true&count_private=true&locale=ru">
+</p>
+
+###
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=shlepa-dev&theme=radical&no-frame=true&no-bg=true&margin-w=4">
 </p>
