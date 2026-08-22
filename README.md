@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/shlepa-dev/shlepa-dev/main/изображение.png" alt="Shlepa_dev" />
-</div>
+Shlepa dev
 
 ###
 
