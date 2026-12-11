@@ -1,46 +1,49 @@
-<h1 align="center">Shlepa_dev</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,js" height="48" alt="C++, Python, JavaScript" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,nginx,postgres" height="48" alt="Git, Nginx, PostgreSQL" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm" height="48" alt="VS Code, Visual Studio, PyCharm" />
-</p>
+<img src="./assets/profile-header.svg" width="100%" alt="Shlepa_dev — Code, Build, Create" />
 
 <br/>
+
+<a href="https://github.com/shlepa-dev">
+  <img src="https://img.shields.io/github/followers/shlepa-dev?style=for-the-badge&logo=github&label=FOLLOWERS&color=252a3a" alt="GitHub followers" />
+</a>
+<a href="https://github.com/shlepa-dev?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore-252a3a?style=for-the-badge&logo=github" alt="Explore repositories" />
+</a>
+
+</div>
+
+---
+
+### Tech stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,js" height="52" alt="C++, Python, JavaScript" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,nginx,postgres" height="52" alt="Git, Nginx, PostgreSQL" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm" height="52" alt="VS Code, Visual Studio, PyCharm" />
+</div>
+
+---
+
+### Featured project
 
 <div align="center">
   <a href="https://github.com/shlepa-dev/Shlepa-card">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shlepa-dev&repo=Shlepa-card&theme=radical&hide_border=true" alt="Shlepa Card repository" />
+    <img src="https://img.shields.io/badge/SHLEPA%20CARD-Offline%20loyalty%20cards-6c63ff?style=for-the-badge&logo=github&logoColor=white" alt="Shlepa Card — offline loyalty cards" />
   </a>
+  <p><sub>A small collection of projects, experiments and tools.</sub></p>
 </div>
 
-<br/>
+---
+
+### GitHub activity
 
 <div align="center">
-  <a href="https://github.com/shlepa-dev">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=shlepa-dev&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&rank_icon=github&locale=ru" alt="GitHub statistics for shlepa-dev" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shlepa-dev&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Most used languages for shlepa-dev" />
-  </a>
+  <img width="72%" src="https://streak-stats.demolab.com?user=shlepa-dev&hide_border=true&background=0d1117&ring=8b7bff&fire=ffb86c&currStreakLabel=8b7bff&sideLabels=9da7b3&dates=7d8590&currStreakNum=e6edf3&sideNums=e6edf3" alt="GitHub contribution streak for shlepa-dev" />
 </div>
 
-<br/>
-
 <div align="center">
-  <a href="https://github.com/shlepa-dev">
-    <img src="https://github-profile-trophy.vercel.app/?username=shlepa-dev&theme=radical&no-frame=true&margin-w=15&row=1" alt="GitHub trophies for shlepa-dev" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/shlepa-dev">
-    <img src="https://streak-stats.demolab.com/?user=shlepa-dev&theme=radical&hide_border=true" alt="Contribution streak for shlepa-dev" />
-  </a>
+  <sub>Thanks for stopping by!</sub>
 </div>
