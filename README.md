@@ -15,9 +15,8 @@
 <br/>
 
 <div align="center">
-  <a href="https://github.com/shlepa-dev">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=shlepa-dev&show_icons=true&theme=radical&hide_border=true&count_private=true&locale=ru" alt="GitHub statistics" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shlepa-dev&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Most used languages" />
+  <a href="https://github.com/shlepa-dev/Shlepa-card">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shlepa-dev&repo=Shlepa-card&theme=radical&hide_border=true" alt="Shlepa Card repository" />
   </a>
 </div>
 
@@ -25,7 +24,8 @@
 
 <div align="center">
   <a href="https://github.com/shlepa-dev">
-    <img src="https://github-profile-trophy.vercel.app/?username=shlepa-dev&theme=radical&no-frame=true&margin-w=15&row=1" alt="GitHub trophies" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=shlepa-dev&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&rank_icon=github&locale=ru" alt="GitHub statistics for shlepa-dev" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shlepa-dev&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Most used languages for shlepa-dev" />
   </a>
 </div>
 
@@ -33,6 +33,14 @@
 
 <div align="center">
   <a href="https://github.com/shlepa-dev">
-    <img src="https://streak-stats.demolab.com/?user=shlepa-dev&theme=radical&hide_border=true" alt="GitHub streak" />
+    <img src="https://github-profile-trophy.vercel.app/?username=shlepa-dev&theme=radical&no-frame=true&margin-w=15&row=1" alt="GitHub trophies for shlepa-dev" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/shlepa-dev">
+    <img src="https://streak-stats.demolab.com/?user=shlepa-dev&theme=radical&hide_border=true" alt="Contribution streak for shlepa-dev" />
   </a>
 </div>
